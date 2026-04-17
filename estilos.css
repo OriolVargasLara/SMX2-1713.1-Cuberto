@@ -1,0 +1,146 @@
+/* Reseteo y Tipografía */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Helvetica Neue', Helvetica, Arial, sans-serif;
+}
+
+.contenedor {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 0 40px;
+}
+
+/* Cabecera */
+.seccion-cabecera {
+    padding: 100px 0;
+    background-color: #ffffff;
+}
+
+.subtitulo {
+    font-size: 18px;
+    margin-bottom: 30px;
+    color: #000;
+}
+
+.titulo-grande {
+    font-size: 80px;
+    color: #008080; /* Color teal de la imagen */
+    line-height: 1;
+    max-width: 800px;
+}
+
+/* Estructura de Proyectos */
+.proyecto {
+    padding: 80px 0;
+    display: flex;
+    align-items: center;
+    min-height: 550px;
+}
+
+.fila {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    width: 100%;
+    gap: 60px;
+}
+
+.columna {
+    flex: 1;
+}
+
+.texto h2 {
+    font-size: 32px;
+    margin-bottom: 30px;
+}
+
+.resumen {
+    font-size: 48px;
+    color: #888;
+    line-height: 1.2;
+    margin-bottom: 40px;
+}
+
+.etiquetas {
+    font-size: 16px;
+    font-weight: bold;
+}
+
+.columna img {
+    max-width: 100%;
+    height: auto;
+    border-radius: 12px;
+}
+
+/* Colores de Fondo según la imagen de escritorio */
+.fondo-lila { background-color: #F3EEF5; }   /* section-1 */
+.fondo-crema { background-color: #FAF5F3; }  /* section-2 */
+.fondo-menta { background-color: #F2F9F8; }  /* section-3 */
+
+/* Pie de Página */
+.pie-pagina {
+    background-color: #000000;
+    color: #ffffff;
+    padding: 100px 0;
+}
+
+.titulo-footer {
+    font-size: 24px;
+    margin-bottom: 60px;
+    border-bottom: 1px solid #333;
+    padding-bottom: 20px;
+}
+
+.rejilla-footer {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 40px;
+}
+
+.col-footer h4 {
+    color: #666;
+    font-size: 14px;
+    margin-bottom: 20px;
+}
+
+.col-footer ul {
+    list-style: none;
+}
+
+.col-footer li {
+    font-size: 14px;
+    margin-bottom: 10px;
+}
+
+/* --- DISEÑO RESPONSIVE (Media Queries) --- */
+
+/* Ajuste para tablets y móviles */
+@media (max-width: 1024px) {
+    .titulo-grande { font-size: 60px; }
+    .resumen { font-size: 36px; }
+}
+
+/* Ajuste para versión móvil según maqueta "cuberto-mobile.jpg" */
+@media (max-width: 768px) {
+    .fila {
+        flex-direction: column !important; /* Apilado vertical */
+        text-align: left;
+    }
+
+    /* En móvil, la imagen siempre va debajo del texto */
+    .fila.inversa {
+        flex-direction: column !important;
+    }
+
+    .seccion-cabecera { padding: 60px 0; }
+    .titulo-grande { font-size: 40px; }
+    
+    .proyecto { padding: 40px 0; }
+    .resumen { font-size: 28px; }
+
+    .rejilla-footer {
+        grid-template-columns: 1fr 1fr; /* 2 columnas en móvil */
+    }
+}
